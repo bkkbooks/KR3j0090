@@ -1,0 +1,80 @@
+canonical_identifier: bkk:krp/KR3j0090/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3j0090/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 麈史
+  date: '2015-08-24 23:22:48.161150'
+  source:
+    repository: kanripo
+    path: KR3j0090
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3j0090_000-WYG.yaml, hash: 'sha256:061c77d5bef39914469cc8ca2980b3b89b9e5be4842048f4d9eb07ce8d6b87ad'}
+  - {seq: 1, filename: KR3j0090_001-WYG.yaml, hash: 'sha256:800d37c450c956050c52cb0b6a4d9bd6bbf8081655fedc9d35e317d4d41774b5'}
+  - {seq: 2, filename: KR3j0090_002-WYG.yaml, hash: 'sha256:ae7116ae44fd918dba63a3c42bc015fb4e4d3b809810d4046ceaa41b0009455e'}
+  - {seq: 3, filename: KR3j0090_003-WYG.yaml, hash: 'sha256:e4df7d50cb16ac00673ac0594cec95517ed221b336a2fd41fb8d7359c7572925'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3j0090_000-WYG.markers.yaml, hash: 'sha256:ad287d36410b362a53e35c9775b34d610296e705a838f05f841d094db47f5c17'}
+  - {seq: 1, role: markers, filename: assets/KR3j0090_001-WYG.markers.yaml, hash: 'sha256:881fbfabaeb6fb4c02b93fda486813b5d13bde70f9942aa7f5a02f6e4319e9bb'}
+  - {seq: 2, role: markers, filename: assets/KR3j0090_002-WYG.markers.yaml, hash: 'sha256:9a00bc9141ca1ab20bd908a53e43e3123bac8acbaaae6e764f37ab4ce509dc4a'}
+  - {seq: 3, role: markers, filename: assets/KR3j0090_003-WYG.markers.yaml, hash: 'sha256:0aeca1d222626b3b814b1a4c2309df3ab1d1c4fdea9a8417d1479d2f6c062dce'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3j0090_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 733
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3j0090_WYG_000-4a
+    span:
+    - body
+    - 733
+    - 947
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3j0090_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 7885
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3j0090_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 15273
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3j0090_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 6419
+  label: 卷三
+  type: section
+  level: 1
+hash: sha256:b746123e6617c9fcd2a17e6c4a22e71b85b3a2e252a8cc21671ceac3726d8b69
